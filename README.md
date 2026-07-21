@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gradient Theme</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
 
   <style>
     * { box-sizing: border-box; }
@@ -11,11 +11,9 @@
     body {
       margin: 0;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
       font-family: Arial, sans-serif;
       color: white;
-      background: linear-gradient(135deg, #ff512f, #dd2476, #7f00ff);
+      background: linear-gradient(135deg, #6a11cb, #2575fc, #00c6ff);
       background-size: 300% 300%;
       animation: gradient 9s ease infinite;
     }
@@ -25,41 +23,71 @@
       50% { background-position: 100% 50%; }
     }
 
-    .card {
-      width: min(90%, 580px);
-      padding: 48px 36px;
-      text-align: center;
-      border: 1px solid rgba(255, 255, 255, .35);
-      border-radius: 24px;
-      background: rgba(255, 255, 255, .14);
-      backdrop-filter: blur(14px);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, .22);
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 22px 8%;
     }
 
-    h1 { margin-top: 0; font-size: 2.5rem; }
+    .logo { font-size: 24px; font-weight: bold; }
 
-    p { opacity: .9; line-height: 1.6; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: grid;
+      place-items: center;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 650px;
+      padding: 48px 35px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 24px;
+      background: rgba(255,255,255,.15);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 45px rgba(0,0,0,.2);
+    }
+
+    h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin: 0 0 16px; }
+    p { font-size: 18px; line-height: 1.6; }
 
     button {
-      margin-top: 16px;
-      padding: 13px 26px;
-      border: 0;
-      border-radius: 999px;
+      margin-top: 14px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 30px;
       background: white;
-      color: #7f00ff;
+      color: #2575fc;
+      font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
-
-    button:hover { transform: scale(1.05); }
   </style>
 </head>
 
 <body>
-  <main class="card">
-    <h1>Gradient Website</h1>
-    <p>Simple, modern, animated gradient theme.</p>
-    <button onclick="alert('Welcome!')">Get Started</button>
+  <nav>
+    <div class="logo">MySite</div>
+    <div>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <section class="card">
+      <h1>Welcome to My Website</h1>
+      <p>Yeh meri modern gradient-theme website hai.</p>
+      <button onclick="alert('Welcome!')">Get Started</button>
+    </section>
   </main>
 </body>
 </html>
